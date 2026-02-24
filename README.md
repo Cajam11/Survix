@@ -1,5 +1,4 @@
 # Survix: A Web-Based Survey System
-[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/Cajam11/Survix)
 
 Survix is a full-stack web application designed for creating, managing, and analyzing surveys. It features a role-based system distinguishing between regular users who can fill out surveys and administrators who have full control over survey creation and response management. The application is built with Node.js, Express, and a MySQL database on the backend, and vanilla HTML, CSS, and JavaScript on the frontend.
 
