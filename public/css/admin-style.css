@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 50px auto;
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 40px 60px;
+  border-radius: 30px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.prvr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.prvr h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+  background-color: rgba(255, 255, 255, 0.1);
+  font-weight: bold;
+}
+
+td button {
+  margin-right: 6px;
+}
+
+input[type="text"], select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+input::placeholder {
+  color: #ccc;
+}
+
+select {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+/* Všeobecný štýl pre všetky hlavné tlačidlá */
+.btn,
+button.editBtn,
+button.viewAnswersBtn,
+button.addQuestionBtn,
+button.addOptionBtn,
+button.cancelBtn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  background-image: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+  margin: 5px 4px;
+}
+
+.btn:hover,
+button.editBtn:hover,
+button.deleteBtn:hover,
+button.viewAnswersBtn:hover,
+button.addQuestionBtn:hover,
+button.addOptionBtn:hover,
+button.cancelBtn:hover {
+  transform: scale(1.05);
+}
+
+/* Špeciálny štýl pre malé X tlačidlo */
+button.removeQuestionBtn,
+button.deleteBtn,
+button.removeOptionBtn {
+  /* background-color: #ff4b5c;
+  border-radius: 100%;
+  padding: 6px 10px;
+  padding-top: -5px;
+  margin-left: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none; */
+
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  background-color: #ff4b5c;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+  margin: 5px 4px;
+}
+
+button.removeQuestionBtn:hover,
+button.deleteBtn:hover,
+button.removeOptionBtn:hover {
+  background-color: #ff1e2d;
+  transform: scale(1.05);
+}
+
+button.btnSpat{
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  background-image: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button.btnSpat{
+  transform: scale(1.05);
+}
+
+/* Pridanie okolia otázky */
+.question-input {
+  margin-bottom: 20px;
+  padding: 16px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 30px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  input[type="text"], select {
+    font-size: 14px;
+  }
+
+  .header-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

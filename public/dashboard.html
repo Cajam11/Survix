@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="shortcut icon" href="images/logo(bez textu).png" type="image/x-icon">
+</head>
+<body>
+  <div class="container">
+    <h1 id="welcomeText">Vitaj!</h1>
+
+    <div id="adminPanel" style="display: none;">
+      <h3>Admin sekcia</h3>
+      <a href="admin.html" class="btn">Spravovať dotazníky</a>
+    </div>
+
+    <div id="userPanel" style="display: none;">
+      <h3>Dotazníky pre teba</h3>
+      <a href="survey.html" class="btn">Zobraziť dotazníky</a>
+    </div>
+
+    <button onclick="logout()" class="btn" style="margin-top: 20px;">Odhlásiť sa</button>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

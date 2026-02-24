@@ -1,0 +1,148 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+/* Kontajner s formulárom */
+.container {
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 30px;
+  padding: 40px 60px;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Nadpis dotazníka */
+.container > h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #cfcfff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Formulár */
+form#surveyForm {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Každá otázka */
+.question-block {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 20px 25px;
+  box-shadow: 0 4px 12px rgba(31, 38, 135, 0.2);
+  color: #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* odstránený border-left a hover efekt */
+}
+
+.question-block label {
+  font-weight: 600;
+  font-size: 18px;
+  color: #cfcfff;
+}
+
+.required-label {
+  color: #ff5c5c;
+  font-weight: 700;
+  font-size: 14px;
+  margin-left: 6px;
+}
+
+/* Textové polia */
+input[type="text"],
+textarea,
+select {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 15px;
+  color: #eee;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.2);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  resize: vertical;
+  min-height: 40px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+input[type="text"]:focus,
+textarea:focus,
+select:focus {
+  background: rgba(255, 255, 255, 0.3);
+  outline: none;
+  box-shadow: 0 0 8px 2px #6a11cb;
+}
+
+/* Radio a checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 10px;
+  accent-color: #6a11cb;
+  cursor: pointer;
+}
+
+.question-block label > input[type="radio"],
+.question-block label > input[type="checkbox"] {
+  vertical-align: middle;
+}
+
+/* Button */
+button[type="submit"] {
+  margin-top: 10px;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  align-self: center;
+  width: 200px;
+}
+
+button[type="submit"]:hover {
+  transform: scale(1.05);
+  background: linear-gradient(315deg, #2575fc 0%, #6a11cb 74%);
+}
+
+/* Chybové hlásenie */
+.error {
+  color: #ff5c5c;
+  font-weight: 700;
+  text-align: center;
+  padding: 10px;
+  background-color: rgba(255, 92, 92, 0.2);
+  border-radius: 12px;
+}

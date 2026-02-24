@@ -1,0 +1,132 @@
+[
+  {
+    "id": "1748111807120",
+    "surveyId": "1748106415369",
+    "userEmail": "pauco.filip1@gmail.com",
+    "answers": {
+      "0": [
+        "neviem"
+      ],
+      "1": "moznoo"
+    },
+    "submittedAt": "2025-05-24T18:36:47.120Z"
+  },
+  {
+    "id": "1748111898009",
+    "surveyId": "1748110280590",
+    "userEmail": "pauco.fifo@gmail.com",
+    "answers": {
+      "0": [
+        "dgfvfv"
+      ]
+    },
+    "submittedAt": "2025-05-24T18:38:18.009Z"
+  },
+  {
+    "id": "1748114164034",
+    "surveyId": "1748110280590",
+    "userEmail": "pauco.filip1@gmail.com",
+    "answers": {
+      "0": [
+        "vdfvdf",
+        "dfvvdf"
+      ]
+    },
+    "submittedAt": "2025-05-24T19:16:04.035Z"
+  },
+  {
+    "id": "1748156799118",
+    "surveyId": "1748110829775",
+    "userEmail": "pauco.filip1@gmail.com",
+    "answers": {
+      "0": "sigmaa",
+      "1": [
+        "fffvf",
+        "fvvfdf"
+      ],
+      "2": ""
+    },
+    "submittedAt": "2025-05-25T07:06:39.118Z"
+  },
+  {
+    "id": "1748157798918",
+    "surveyId": "1748106415369",
+    "userEmail": "pauco.fifo@gmail.com",
+    "answers": {
+      "0": [],
+      "1": "moznoo"
+    },
+    "submittedAt": "2025-05-25T07:23:18.918Z"
+  },
+  {
+    "id": "1748158016680",
+    "surveyId": "1748110829775",
+    "userEmail": "pauco.fifo@gmail.com",
+    "answers": {
+      "0": "bvccccc",
+      "1": [
+        "fffvf",
+        "fvvfdf"
+      ],
+      "2": ""
+    },
+    "submittedAt": "2025-05-25T07:26:56.680Z"
+  },
+  {
+    "id": "1748160589906",
+    "surveyId": "1748158453070",
+    "userEmail": "pauco.fifo@gmail.com",
+    "answers": {
+      "0": "Ano je",
+      "1": [
+        "Nie"
+      ],
+      "2": "Ano"
+    },
+    "submittedAt": "2025-05-25T08:09:49.907Z"
+  },
+  {
+    "id": "1748253209112",
+    "surveyId": "1748253192437",
+    "userEmail": "email@admin",
+    "answers": {
+      "0": [
+        "ano"
+      ],
+      "1": "Nie"
+    },
+    "submittedAt": "2025-05-26T09:53:29.112Z"
+  },
+  {
+    "id": "1748253256932",
+    "surveyId": "1748253192437",
+    "userEmail": "paprik@email",
+    "answers": {
+      "0": [
+        "nie"
+      ],
+      "1": "Ano"
+    },
+    "submittedAt": "2025-05-26T09:54:16.932Z"
+  },
+  {
+    "id": "1748685231247",
+    "surveyId": "1748685225299",
+    "userEmail": "pauco.filip1@gmail.com",
+    "answers": {
+      "0": "Ano"
+    },
+    "submittedAt": "2025-05-31T09:53:51.247Z"
+  },
+  {
+    "id": "1748803888301",
+    "surveyId": "1748158453070",
+    "userEmail": "pauco.filip1@gmail.com",
+    "answers": {
+      "0": "kjhgfd",
+      "1": [],
+      "2": "Ano"
+    },
+    "submittedAt": "2025-06-01T18:51:28.301Z"
+  }
+]

@@ -1,0 +1,154 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+/* Hlavička */
+header {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px 40px;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 30px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#username {
+  font-weight: 700;
+  color: #ccc;
+}
+
+#logoutBtn {
+  padding: 10px 18px;
+  background: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+  border: none;
+  border-radius: 20px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  font-size: 16px;
+}
+
+#logoutBtn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(315deg, #2575fc 0%, #6a11cb 74%);
+}
+
+/* Hlavná časť */
+main {
+  width: 100%;
+  max-width: 1200px;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Kontajner s dotazníkmi */
+.container {
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 30px;
+  padding: 40px 60px;
+  width: 100%;
+  max-width: 1200px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Karty */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(31, 38, 135, 0.2);
+  padding: 25px;
+  transition: 0.3s ease;
+  border-left: 6px solid #6a11cb;
+  color: #eee;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(38, 69, 217, 0.4);
+  border-left-color: #2575fc;
+}
+
+.card h2 {
+  color: #cfcfff;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+.status {
+  font-weight: 700;
+  color: #6a11cb;
+}
+
+/* Vyplnené */
+.filled {
+  background: rgba(255, 255, 255, 0.05);
+  border-left-color: #444466;
+  color: #666688;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.filled .status {
+  color: #666688;
+}
+
+.error {
+  color: #ff5c5c;
+  font-weight: 700;
+  text-align: center;
+  padding: 10px;
+  background-color: rgba(255, 92, 92, 0.2);
+  border-radius: 12px;
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "1748106415369",
+    "title": "sigma",
+    "questions": [
+      {
+        "text": "si sigmaa?",
+        "type": "checkbox",
+        "required": true,
+        "options": [
+          "neviem",
+          "moznoo",
+          "samozrejme"
+        ]
+      },
+      {
+        "text": "si beta",
+        "type": "radio",
+        "required": false,
+        "options": [
+          "urcite niee",
+          "mozn",
+          "aňoo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1748110280590",
+    "title": "Super dotazniiiiiiik",
+    "questions": [
+      {
+        "text": "nieco",
+        "type": "checkbox",
+        "required": true,
+        "options": [
+          "gffgv",
+          "dgfvfv",
+          "vdfvdf",
+          "dfvvdf"
+        ]
+      },
+      {
+        "text": "Skibidi toilet?",
+        "type": "checkbox",
+        "required": true,
+        "options": [
+          "fdvsdcc",
+          "dfvvvvvcsx"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1748110829775",
+    "title": "neviem uzzzz",
+    "questions": [
+      {
+        "text": "neviem",
+        "type": "text",
+        "required": true,
+        "options": []
+      },
+      {
+        "text": "gghjkkkkk",
+        "type": "checkbox",
+        "required": false,
+        "options": [
+          "fffvf",
+          "fvvfdf",
+          "fvdvdfvfd"
+        ]
+      },
+      {
+        "text": "vvvvvvvvvvvvvv",
+        "type": "radio",
+        "required": false,
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "1748158453070",
+    "title": "neviem asi ano",
+    "questions": [
+      {
+        "text": "Super je toto??",
+        "type": "text",
+        "required": true,
+        "options": []
+      },
+      {
+        "text": "Neni to supre?",
+        "type": "checkbox",
+        "required": false,
+        "options": [
+          "Ano",
+          "Nie"
+        ]
+      },
+      {
+        "text": "Oukejjj? alebo ne?",
+        "type": "radio",
+        "required": true,
+        "options": [
+          "Ano",
+          "Nie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1748678435788",
+    "title": "Novy Dot.",
+    "questions": [
+      {
+        "text": "Funguje",
+        "type": "text",
+        "required": true,
+        "options": []
+      },
+      {
+        "text": "Alebo ne?",
+        "type": "checkbox",
+        "required": false,
+        "options": [
+          "Ale hej",
+          "Ale ne"
+        ]
+      },
+      {
+        "text": "Nwm uz",
+        "type": "radio",
+        "required": false,
+        "options": [
+          "Sigma",
+          "ligma"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1748686789177",
+    "title": "Dalsi dotaznicek",
+    "questions": [
+      {
+        "text": "Uz fakt neviem aku otazku dat?",
+        "type": "text",
+        "required": true,
+        "options": []
+      },
+      {
+        "text": "Ty vies?",
+        "type": "checkbox",
+        "required": true,
+        "options": [
+          "mozno",
+          "Ano"
+        ]
+      },
+      {
+        "text": "Urcite vyber 2 moznosti",
+        "type": "checkbox",
+        "required": true,
+        "options": [
+          "fortnite",
+          "minecrafr",
+          "nic"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "email": "pauco.filip1@gmail.com",
+    "username": "Sigma",
+    "password": "neviem123",
+    "role": "user"
+  },
+  {
+    "email": "email@admin",
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "email": "sigma@email",
+    "username": "sigma",
+    "password": "neviem123",
+    "role": "user"
+  },
+  {
+    "email": "abc@email",
+    "username": "Mato",
+    "password": "neviem123",
+    "role": "user"
+  },
+  {
+    "email": "pauco.fifo@gmail.com",
+    "username": "Fifo",
+    "password": "neviem123",
+    "role": "user"
+  },
+  {
+    "email": "paprik@email",
+    "username": "Papusko",
+    "password": "neviem123",
+    "role": "user"
+  },
+  {
+    "email": "skibidi@email",
+    "username": "Skibidak",
+    "password": "neviem123",
+    "role": "user"
+  }
+]

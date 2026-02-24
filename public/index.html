@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dotazníkový systém</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="shortcut icon" href="images/logo(bez textu).png" type="image/x-icon">
+</head>
+<body>
+  <div class="container">
+    <img src="images/logo(s textom).png" alt="Logo">
+    <h1>Vitaj v dotazníkovom systéme</h1>
+    <p>Prosím, prihlás sa pre pokračovanie.</p>
+    <a href="login.html" class="btn">Prihlásiť sa</a>
+    <p>Nemáš ešte účet?</p><a href="register.html">Zeregistruj sa</a>
+  </div>
+
+  <script>
+    // Ak je používateľ už prihlásený, presmeruj na dashboard
+    const user = JSON.parse(localStorage.getItem("currentUser"));
+    if (user) {
+      window.location.href = "dashboard.html";
+    }
+  </script>
+</body>
+</html>

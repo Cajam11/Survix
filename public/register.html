@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registrácia</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="images/logo(bez textu).png" type="image/x-icon">
+  <script defer src="js/register.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Registrácia</h1>
+    <form id="registerForm">
+      <label>Email:<br />
+        <input type="email" id="email" required />
+      </label><br />
+      <label>Username:<br />
+        <input type="text" id="username" required />
+      </label><br />
+      <label>Heslo:<br />
+        <input type="password" id="password" required />
+      </label><br />
+      <button type="submit">Registrovať</button>
+    </form>
+    <p id="registerError"></p>
+  </div>
+</body>
+</html>

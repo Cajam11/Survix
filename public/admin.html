@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin - Správa dotazníkov</title>
+  <link rel="stylesheet" href="css/admin-style.css" />
+  <link rel="shortcut icon" href="images/logo(bez textu).png" type="image/x-icon">
+</head>
+<body>
+  <div class="container">
+    <div class="prvr">
+      <h1>Správa dotazníkov</h1>
+      <button id="logoutBtn" class="btn" style="margin-top: 20px;">Odhlásiť sa</button>
+    </div>
+
+    <section id="surveysListSection">
+      <table id="surveysTable">
+        <thead>
+          <tr>
+            <th>Názov</th>
+            <th>Počet otázok</th>
+            <th>Akcie</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="createSurveySection" style="margin-top: 3rem;">
+      <h2>Vytvoriť nový dotazník</h2>
+      <form id="newSurveyForm">
+        <input type="text" id="newSurveyTitle" placeholder="Názov dotazníka" required />
+        <div id="newQuestionsContainer" style="margin-top: 1rem;"></div>
+        <button type="button" id="addQuestionBtn" style="margin-top: 10px;">Pridať otázku</button>
+        <br /><br />
+        <button type="submit" class="btn">Uložiť dotazník</button>
+      </form>
+    </section>
+
+    <section id="editSurveySection" style="display:none; margin-top: 3rem;">
+      <h2>Upraviť dotazník</h2>
+      <form id="editSurveyForm">
+        <input type="text" id="editSurveyTitle" placeholder="Názov dotazníka" required />
+        <div id="editQuestionsContainer" style="margin-top: 1rem;"></div>
+        <button type="button" id="editAddQuestionBtn" style="margin-top: 10px;">Pridať otázku</button>
+        <br /><br />
+        <button type="submit" class="btn">Uložiť zmeny</button>
+        <button type="button" id="cancelEditBtn" style="margin-left: 1rem;">Zrušiť</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
+
